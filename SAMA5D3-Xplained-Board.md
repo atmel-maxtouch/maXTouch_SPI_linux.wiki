@@ -14,4 +14,5 @@ The project should be extracted to a local directory on the user’s PC.  The co
 The following links contain additional information regarding the demo project for the SAMA5D3 Xplained board and the supporting tools for the evaluation kit.
 
 https://www.linux4sam.org/bin/view/Linux4SAM/Sama5d3XplainedMainPage
+
 https://www.linux4sam.org/bin/view/Linux4SAM/DT-Overlay
