@@ -1,5 +1,5 @@
-SPI Background Information
---------------------------
+SPI Background
+--------------
 
 The Serial Peripheral Interface is a simple and efficient interface based on a hardware multiplexed shift register. The interface consists of the clock, data_in, data_out and chip select line.  In the case of maXTouch devices, an interrupt line is also used.  SPI can operate in either full duplex mode or half duplex.  For this SPI Linux driver, operation is in half duplex mode. 
 
