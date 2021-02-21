@@ -1,4 +1,4 @@
-Developmnet Platform
+Development Platform
 --------------------
 
 The platform used for testing and integration is the SAMA5D3 Xplained development board using the SAMA5D36 Cortex-A5 embedded microprocessor.  A pre-built headless Yocto project provides a basis for touch driver development, testing, and integration.
