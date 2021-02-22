@@ -7,3 +7,5 @@
   * [[Device Tree Files]]
   * [[Compiling Device Tree files]]
   * [[Building the FIT image]]
+  * [[Loading FIT image in u-boot]]
+  * [[Configuring the Kernel Options]]
