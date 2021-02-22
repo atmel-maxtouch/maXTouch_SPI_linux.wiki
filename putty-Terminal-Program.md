@@ -3,7 +3,7 @@ serial communication. The putty terminal program is used throughout this documen
 driver and exercise the various features that are supported by the maXTouch devices.
 
 To install putty enter the following commands in the terminal window.
-
+ 
 `sudo apt-get update`
 
 `sudo apt install putty`
