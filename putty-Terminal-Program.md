@@ -31,3 +31,5 @@ configure the terminal emulator (as in text below).
     [167306. 769108] usb 1-5: FTDI USB Serial Device converter now attached to ttyUSB0
 
 Baud rate settings: 115200, 8bits, parity none, 1 stop bit, no flow control
+
+![](https://github.com/atmel-maxtouch/maXTouch_SPI_linux/blob/spi_update_v1/wiki_images/putty.png)
