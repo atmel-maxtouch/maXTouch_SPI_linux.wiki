@@ -14,7 +14,7 @@
   * [[Object-based Protocol]]
   * [[Power Up and Reset]]
   * [[Downloading the Configuration]]
-  * [[Triggering Configuration Download with sysfs]]
+    * [[Triggering Configuration Download with sysfs]]
   * [[Firmware Upgrade]]
 * [[SPI Controller Requirements]]
   * [[Controller Timing Requirements]]
