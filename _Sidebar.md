@@ -9,4 +9,5 @@
   * [[Compiling Device Tree files]]
   * [[Building the FIT image]]
   * [[Loading FIT image in u-boot]]
+  * [[Programming the SAMA5D3 Xplained Board]]
   
