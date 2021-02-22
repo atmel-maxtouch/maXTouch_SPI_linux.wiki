@@ -11,7 +11,6 @@
   * [[Loading FIT image in u-boot]]
   * [[Programming the SAMA5D3 Xplained Board]]
 * [[maXTouch SPI Linux Driver]]
-  * [[SPI Driver - mchp_spi.ts.c]]
   * [[Object-based Protocol]]
   * [[Power Up and Reset]]
   * [[Downloading the Configuration]]
