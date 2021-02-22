@@ -5,7 +5,8 @@
   * [[putty Terminal Program]]
 * [[Building Source and Setting Up Tools]]
   * [[Device Tree Files]]
+  * [[Configuring the Kernel Options]]
   * [[Compiling Device Tree files]]
   * [[Building the FIT image]]
   * [[Loading FIT image in u-boot]]
-  * [[Configuring the Kernel Options]]
+  
