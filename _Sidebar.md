@@ -5,3 +5,5 @@
   * [[putty Terminal Program]]
 * [[Building Source and Setting Up Tools]]
   * [[Device Tree Files]]
+  * [[Compiling Device Tree files]]
+  * [[Building the FIT image]]
