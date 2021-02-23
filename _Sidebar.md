@@ -17,11 +17,9 @@
     * [[Triggering Configuration Download with sysfs]]
   * [[Firmware Upgrade]]
 * [[SPI Controller Requirements]]
-  * [[Controller Timing Requirements]]
 * [[Debugging the Driver]]
   * [[Enabling Driver Debug Messages]]
   * [[Viewing Touch Events (evtest)]]
-  * [[Viewing Touch Events (getevent)]]
   * [[Debug File System Interface (sysfs)]]
   * [[mxt-app]]
   
