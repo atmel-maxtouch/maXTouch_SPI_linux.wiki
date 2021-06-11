@@ -9,7 +9,7 @@ To program the board:
 
 Issue the following command from the linux4sama-poky-sama5d3_xplained_headless-2020.04 directory:
 
-    samba_3.2.2/samba -x demo_linux_nandflash-usb.qml
+    samba_3.2.2/samba -x demo_linux_nandflash_usb.qml
 
 The serial terminal will show the status of the NAND Flash while in programming mode.
 When the flashing process has completed, power cycle the board.
