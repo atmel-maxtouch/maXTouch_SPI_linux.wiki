@@ -2,8 +2,8 @@ To build the overlays for the board, first setup the environment variables KERNE
 
 Commands:
 
-	export KERNEL_DIR=~/<project_directory>/linux-at91 
-	export KERNEL_BUILD_DIR=~/<project_directory>/linux-at91
+	export KERNEL_DIR=~/<project_directory>/maXTouch_SPI_linux
+	export KERNEL_BUILD_DIR=~/<project_directory>/maXTouch_SPI_linux
 
 To build the overlays an ARM cross compiler is needed.  If a compiler has not been installed, the following command will install the gcc compiler:
 	
