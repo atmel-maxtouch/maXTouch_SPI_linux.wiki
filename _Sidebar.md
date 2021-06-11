@@ -17,6 +17,7 @@
     * [[Triggering Configuration Download with sysfs]]
   * [[Firmware Upgrade]]
 * [[SPI Controller Requirements]]
+  * [[Patches]]
 * [[Debugging the Driver]]
   * [[Enabling Driver Debug Messages]]
   * [[Viewing Touch Events (evtest)]]
