@@ -11,7 +11,6 @@
   * [[Building the FIT image]]
   * [[Programming the SAMA5D3 Xplained Board]]
   * [[Loading FIT image in u-boot]]
-  * 
 * [[maXTouch SPI Linux Driver]]
   * [[Object-based Protocol]]
   * [[Power Up and Reset]]
