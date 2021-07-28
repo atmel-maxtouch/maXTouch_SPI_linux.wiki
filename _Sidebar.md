@@ -6,6 +6,7 @@
 * [[Building Source and Setting Up Tools]]
   * [[Device Tree Files]]
   * [[Configuring the Kernel Options]]
+  * [[Building the Kernel]]
   * [[Compiling Device Tree files]]
   * [[Building the FIT image]]
   * [[Loading FIT image in u-boot]]
