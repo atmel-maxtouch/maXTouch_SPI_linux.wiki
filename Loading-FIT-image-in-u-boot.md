@@ -38,6 +38,6 @@ Example Output:
 
 This demo project uses the device tree overlays to modify the configuration of the device tree dynamically on bootup. 
  
-If a static configuration is more suitable for the user’s project, the use of the at91-sama5d3_xplained_pda4.dts and at91-sama5d3_xplained_dm_pda4.dtsi can be still be used as an alternative.  
+If a static configuration is more suitable for the user’s project, the use of the **at91-sama5d3_xplained_pda4.dts** and **at91-sama5d3_xplained_dm_pda4.dtsi** can be still be used as an alternative.  
 
 Instructions on show to do this is explained in the “Using the maXTouch Linux Driver” based on the I2C interface.
