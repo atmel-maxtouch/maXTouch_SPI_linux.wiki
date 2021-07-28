@@ -9,8 +9,9 @@
   * [[Building the Kernel]]
   * [[Compiling Device Tree files]]
   * [[Building the FIT image]]
-  * [[Loading FIT image in u-boot]]
   * [[Programming the SAMA5D3 Xplained Board]]
+  * [[Loading FIT image in u-boot]]
+  * 
 * [[maXTouch SPI Linux Driver]]
   * [[Object-based Protocol]]
   * [[Power Up and Reset]]
