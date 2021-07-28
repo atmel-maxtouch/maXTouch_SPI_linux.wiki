@@ -7,7 +7,7 @@ To program the board:
 3.	Release the RESET button.
 4.	Finally close the “Boot Dis” jumper
 
-Copy the compiled device tree files or compiled .itb file to the project directory.
+Copy the compiled device tree files or compiled sama5d3_xplained.itb file to the project directory.
 
 Issue the following command from the linux4sam-poky-sama5d3_xplained_headless-2020.04 directory:
 
