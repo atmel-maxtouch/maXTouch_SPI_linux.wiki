@@ -2,6 +2,7 @@ The FIT image contains the Linux kernel and the overlay file.  To build the FIT 
 
     make sama5d3_xplained.itb
 ...
+
 Output of the make will look something similar to below:
 
     FIT description: Microchip SAMA5D3 Xplained FIT Image
