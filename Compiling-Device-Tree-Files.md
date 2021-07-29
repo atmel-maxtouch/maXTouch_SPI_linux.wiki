@@ -5,11 +5,11 @@ Commands:
 	export KERNEL_DIR=~/<project_directory>/maXTouch_SPI_linux
 	export KERNEL_BUILD_DIR=~/<project_directory>/maXTouch_SPI_linux
 
-To build the overlays an ARM cross compiler is needed.  If a compiler has not been installed, the following command will install the gcc compiler:
+To build the overlays, an ARM cross compiler is needed.  If a compiler has not been installed, the following command will install the gcc compiler:
 	
-	sudo apt-get install gcc-arm-linux-gnueabi
+	apt-get install gcc-arm-linux-gnueabi
 
-To add a system environment variable for the gcc compiler and the ARM architecture, use the following commands:
+To add a temporary system environment variable for the gcc compiler and the ARM architecture, use the following commands:
 
 	export CROSS_COMPILE=arm-linux-gnueabi-
 	export ARCH=arm
