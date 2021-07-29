@@ -1,5 +1,8 @@
 Programming the SAMA5D3 Xplained board requires the use of the SAM-BA application.  You will also need a USB cable to connect the PC to the SAMA5D3 Xplained board. 
 
+First, copy the compiled device tree files or compiled FIT file **sama5d3_xplained.itb** to the demo project directory.
+In this case, the demo project used is **linux4sam-poky-sama5d3_xplained-headless-2020.04**
+
 To program the board:
 
 1.	Open the “Boot Dis” jumper, JP9 (NAND Flash Chip Select)
@@ -7,7 +10,7 @@ To program the board:
 3.	Release the RESET button.
 4.	Finally close the “Boot Dis” jumper
 
-Copy the compiled device tree files or compiled sama5d3_xplained.itb file to the project directory.
+
 
 Issue the following command from the linux4sam-poky-sama5d3_xplained_headless-2020.04 directory:
 
