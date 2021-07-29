@@ -1,13 +1,13 @@
 Loading FIT image in u-boot
 ---------------------------
 
-To load the FIT image along with the preferred configuration, the user is required to modify the boot command by adding a the specific overlay to the end of the current boot command.  The user can follow the sequence below to enable the overlay.
+To load the FIT image along with the preferred configuration, the user is required to modify the boot command by adding specific overlay desired to the end of the current boot command.  The user can follow the sequence below to enable the overlay.
 
-*  On first boot, hit any key to stop the autoboot process. The user should be at the u-boot prompt =>.
-* Type print to display the current bootcmd settings
-* Type editenv bootcmd at the prompt to edit the argument.  
-* Add #pda4 to the end of the argument.
-* Type saveenv to save the current changes.
+* On first boot, hit any key to stop the autoboot process. The user should be at the u-boot prompt =>.
+* Type **print** to display the current bootcmd settings
+* Type **editenv bootcmd** at the prompt to edit the argument.  
+* Add **#pda4** to the end of the argument.
+* Type **saveenv** to save the current changes.
 
 Example Output:
 
