@@ -8,7 +8,7 @@ When the driver is started/resumed, a write to the active and idle acquisition r
 
 During driver probe, a reset of approximately 1 second is performed, during this time no SPI messages are sent.  
 
-Note that the maXTouch device’s /RESET line is active low, so a gpiod_set_value() system call of "1" to the reset_gpio variable will set the /RESET line physically low.
+Note that the maXTouch device’s /RESET line is active low, so a gpiod_set_value() system call of "1" to the reset_gpio pointer will set the /RESET line physically low.
 
 The driver code is as follows:
         
