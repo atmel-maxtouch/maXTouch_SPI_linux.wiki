@@ -31,11 +31,11 @@ The driver will return a warning if the reset line is not defined in device tree
 
      if (IS_ERR_OR_NULL(data->reset_gpio)) {
           if (data->reset_gpio == NULL)
-              dev_warn(&spi->dev, "Warning: reset-gpios not found or undefined\n");
+               dev_warn(&spi->dev, "Warning: reset-gpios not found or undefined\n");
           else {
-              error = PTR_ERR(data->reset_gpio);
-	      dev_err(&spi->dev, "Failed to get reset-gpios: %d\n", error);
-	      return error;
-	  }
+               error = PTR_ERR(data->reset_gpio);
+               dev_err(&spi->dev, "Failed to get reset-gpios: %d\n", error);
+               return error;
+          }
      } else {
 	  dev_info(&spi->dev, "Got Reset GPIO\n");
