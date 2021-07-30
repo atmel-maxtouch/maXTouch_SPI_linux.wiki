@@ -38,4 +38,5 @@ The driver will return a warning if the reset line is not defined in device tree
                return error;
           }
      } else {
-	  dev_info(&spi->dev, "Got Reset GPIO\n");
+          dev_info(&spi->dev, "Got Reset GPIO\n");
+     ---
