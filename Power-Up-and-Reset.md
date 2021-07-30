@@ -2,9 +2,7 @@ The driver controls touch acquisition by altering parameters in the Power Config
 
 When the Linux OS starts, the kernel performs a driver probe to pair hardware components with the supporting driver.
 
-When the driver is removed/suspended, zeros are written to the active and idle acquisition registers in the Power Configuration object.
-  
-This puts the maXTouch device into a deep sleep mode. 
+When the driver is removed/suspended, zeros are written to the active and idle acquisition registers in the Power Configuration object.  This puts the maXTouch device into a deep sleep mode. 
 
 When the driver is started/resumed, a write to the active and idle acquisition registers will enable the touch controller.
 
