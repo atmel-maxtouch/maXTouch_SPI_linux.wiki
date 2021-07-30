@@ -27,7 +27,7 @@ The driver code is as follows:
 To support maxTouch devices with a secondary SPI port, the /RESET line is not required.
 The driver will return a warning if the reset line is not defined in device tree but will continue with the driver probe.
 
-        data->reset_gpio = devm_gpiod_get_optional(&spi->dev, "reset", GPIOD_OUT_HIGH);
+        `data->reset_gpio = devm_gpiod_get_optional(&spi->dev, "reset", GPIOD_OUT_HIGH);`
 
 	if (IS_ERR_OR_NULL(data->reset_gpio)) {
 	     if (data->reset_gpio == NULL)
