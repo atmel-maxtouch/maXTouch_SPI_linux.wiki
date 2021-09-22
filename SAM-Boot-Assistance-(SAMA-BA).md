@@ -7,5 +7,6 @@ Follow the link below to download and extract the SAM-BA program to a directory.
 
 https://www.microchip.com/en-us/development-tool/SAM-BA-In-system-Programmer
 
+Previous versions of the SAM-BA programming application can be found at the following Github link.
 
 https://github.com/atmelcorp/sam-ba/releases
