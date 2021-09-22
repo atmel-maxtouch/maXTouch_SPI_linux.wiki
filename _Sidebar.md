@@ -6,6 +6,7 @@
   * [[putty Terminal Program]]
 * [[Building Source and Setting Up Tools]]
   * [[Device Tree Files]]
+  * [[Updates for Secondary SPI]]
   * [[Configuring the Kernel Options]]
   * [[Building the Kernel]]
   * [[Compiling Device Tree files]]
