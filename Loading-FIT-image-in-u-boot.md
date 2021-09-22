@@ -35,8 +35,6 @@ Example Output:
     Writing to NAND... OK
     OK
     =>
-
-This demo project uses the device tree overlays to modify the configuration of the device tree dynamically on bootup. 
  
 This demo project uses the device tree overlay to modify the configuration of the device tree dynamically on bootup.  If a static configuration is more suitable for the user’s project, a script can be run to modify and update the bootcmd.  
 
