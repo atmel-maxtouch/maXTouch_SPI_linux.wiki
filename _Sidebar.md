@@ -1,6 +1,7 @@
 * [[Home]]
   * [[SAMA5D3 Xplained Board]]
   * [[Serial Peripheral Interface]]
+  * [[SAMA5D3 Pin Out Description]]
   * [[SAM Boot Assistance (SAMA BA)]]
   * [[putty Terminal Program]]
 * [[Building Source and Setting Up Tools]]
