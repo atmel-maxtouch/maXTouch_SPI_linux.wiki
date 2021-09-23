@@ -48,4 +48,4 @@ The following is an example of the firmware update messages:
     mchp_spi_ts spi0.3: T6 Status 0x80 RESET
 
 
-_**Note **_ that maXTouch devices with dual interface will only allow the primary interface to firmware upgrade the device.  
+**Note that maXTouch devices with dual interface will only allow the primary interface to firmware upgrade the device. ** 
