@@ -1,6 +1,6 @@
 SPI Driver - mchp_spi_ts.c
 --------------------------
-The mchp_spi_ts.c Linux driver provides users with an alternative high speed interface to communicate with the maXTouch touchscreen controllers.  It is in the /driver/input/touchscreen/ directory of the Linux kernel.
+The mchp_spi_ts.c Linux driver provides users with an alternative high speed interface to communicate with the maXTouch touchscreen controllers.  It is in the **_/driver/input/touchscreen/_** directory of the Linux kernel.
 
 The main purpose of the maXTouch SPI Linux driver is to read touch events from the input device and transfer the data to the Linux input subsystem.  Event handlers distribute the events from the device, typically to userspace applications that use the information to determine the location of the touch.
 
