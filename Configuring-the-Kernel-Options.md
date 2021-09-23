@@ -19,7 +19,7 @@ The **.config** file is automatically generated from the make command.  The resu
 	
 	CONFIG_TOUCHSCREEN_MCHP_SPI=y
 
-Alternatively, the `menuconfig` application can be used to generate the **.config** file.  To do this, the **Kconfig** file (located in the _drivers/input/touchscreen/ directory_) must contain the `menuconfig` option that will be seen when the user runs the `menuconfig` application.  In this case, the config `TOUCHSCREEN_MCHP_SPI` entry in the **Kconfig** file defines a method that allows the user to chose whether the **mchp_spi_ts.c** driver is included in the compiled image as built-in or as a module.
+Alternatively, the `menuconfig` application can be used to generate the **.config** file.  To do this, the **Kconfig** file (located in the **_drivers/input/touchscreen/ directory_**) must contain the `menuconfig` option that will be seen when the user runs the `menuconfig` application.  In this case, the config `TOUCHSCREEN_MCHP_SPI` entry in the **Kconfig** file defines a method that allows the user to chose whether the **mchp_spi_ts.c** driver is included in the compiled image as built-in or as a module.
 
 Following entry is added to the **Kconfig** file:
 
