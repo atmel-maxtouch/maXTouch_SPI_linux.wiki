@@ -1,4 +1,4 @@
-Programming the SAMA5D3 Xplained board requires the use of the SAM-BA application.  You will also need a USB cable to connect the PC to the SAMA5D3 Xplained board. 
+Programming the SAMA5D3 Xplained board requires the use of the SAM-BA application.  You can find this application on the Microchip website for Linux or Windows.  In the case of this demo project, the version SAM-BA v3.5 is required.
 
 First, copy the compiled device tree files or compiled FIT file **sama5d3_xplained.itb** to the demo project directory.
 In this case, the demo project used is **linux4sam-poky-sama5d3_xplained-headless-2020.04**
