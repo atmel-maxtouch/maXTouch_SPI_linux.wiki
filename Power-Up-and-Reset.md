@@ -1,14 +1,13 @@
-The driver controls touch acquisition by altering parameters in the Power Configuration object.
+The driver controls touch acquisition by altering parameters in the Power Configuration T7 object.
+When the Linux OS starts, the driver probe process pairs hardware components with their supporting drivers.
+If resume is supported, the driver will run the **_mxt-start_** function which brings the device out of deep sleep mode.
 
-When the Linux OS starts, the kernel performs a driver probe to pair hardware components with the supporting driver.
+When the system is suspended, the **_mxt-stop_** function is executed, and a zero value is written to the active and idle acquistion parameters.  This puts the maXTouch device back into deep sleep mode.  
 
-When the driver is removed/suspended, zeros are written to the active and idle acquisition registers in the Power Configuration object.  This puts the maXTouch device into a deep sleep mode. 
+Note when using devices with a dual interface, the Power Configuration T7 object will not be modified during resume and suspend.  This is done to prevent any confusion between the dual interfaces in the Linux kernel.
 
-When the driver is started/resumed, a write to the active and idle acquisition registers will enable the touch controller.
+During driver probe, a reset of approximately 1 second is performed during which this time no SPI messages will be sent.  Note that the maXTouch device’s /RESET line is active low, so a gpiod_set_value system call of 1 to the reset_gpio variable will set the /RESET line low.  
 
-During driver probe, a reset of approximately 1 second is performed, during this time no SPI messages are sent.  
-
-Note that the maXTouch device’s /RESET line is active low, so a gpiod_set_value() system call of "1" to the reset_gpio pointer will set the /RESET line physically low.
 
 The driver code is as follows:
         
