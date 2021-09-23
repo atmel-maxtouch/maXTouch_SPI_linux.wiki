@@ -7,7 +7,7 @@ The .config file is generated using one of the following methods:
 * A `make `command applied to a defconfig file
 * The `menuconfig `application, provides a menu-driven user interface to enable or disable options
 
-The defconfig file is the Linux kernel definition file for specific architectures.  Different flavors of these files and located in the _arch/arm/configs/_ directory.  
+The defconfig file is the Linux kernel definition file for specific architectures.  Different flavors of these files and located in the **_arch/arm/configs/_** directory.  
 
 For the SAMA5D3 platform, the **sama5_defconfig** file is modified. 
 
