@@ -12,6 +12,7 @@
   * [[Compiling Device Tree files]]
   * [[Building the FIT image]]
   * [[Loading FIT image in u-boot]]
+  * [[Modification and compile of U-boot-env.txt]]
   * [[Programming the SAMA5D3 Xplained Board]]
 * [[maXTouch SPI Linux Driver]]
   * [[Object-based Protocol]]
