@@ -1,7 +1,7 @@
 Modification and compile of the U-boot-env.txt file
 ----------------------------
 
-The U-boot environment binary file  _(u-boot-env.bin)_ contained in the project folder holds environment variables for u-boot. 
+The U-boot environment binary file  **_(u-boot-env.bin)_** contained in the project folder holds environment variables for u-boot. 
 
 To adjust these particular parameters, the u-boot-env.txt file can be modified using a standard text editor.
 
