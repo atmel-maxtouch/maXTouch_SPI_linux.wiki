@@ -24,7 +24,7 @@
   * [[SPI Timings without use of interrupt (READ)]]
   * [[SPI Timings without use of interrupt (WRITE]]
   * [[SPI Timings with interrupt]]
-  * [[Patches]]
+  * [[Kernel Patches]]
 * [[Debugging the Driver]]
   * [[Enabling Driver Debug Messages]]
   * [[Viewing Touch Events (evtest)]]
