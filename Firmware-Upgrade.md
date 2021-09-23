@@ -47,4 +47,4 @@ The following is an example of the firmware update messages:
     mchp_spi_ts spi0.3: Family: 164 Variant: 74 Firmware V1.0.AA Objects: 32
     mchp_spi_ts spi0.3: T6 Status 0x80 RESET
 
-**Note that**
+**Note that some maXTouch devices with dual interfaces will only allow the primary interface to firmware upgrade the device.**
