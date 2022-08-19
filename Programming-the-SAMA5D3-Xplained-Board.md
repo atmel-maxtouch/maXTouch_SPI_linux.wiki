@@ -21,13 +21,13 @@ When the flashing process has completed, power cycle the board.
 
 Content of demo_linux_nandflash_usb.qml file: 
 
- import SAMBA 3.5
- import SAMBA.Connection.Serial 3.5
- import SAMBA.Device.SAMA5D3 3.5
+    import SAMBA 3.5
+    import SAMBA.Connection.Serial 3.5
+    import SAMBA.Device.SAMA5D3 3.5
 
- SerialConnection {
+    SerialConnection {
 
-	device: SAMA5D3Xplained {
+    device: SAMA5D3Xplained {
 		config {
 			nandflash {
 				header: 0xc0902405
