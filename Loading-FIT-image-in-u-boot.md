@@ -1,6 +1,8 @@
 Loading FIT image in u-boot
 ---------------------------
 
+THIS STEP IS NOT REQUIRED IF THE OVERLAY IS ALREADY BUILT INTO THE **_u-boot_env.bin_**.
+
 To load the FIT image along with the preferred configuration, the user is required to modify the boot command by adding specific overlay desired to the end of the current boot command.  The user can follow the sequence below to enable the overlay.
 
 * On first boot, hit any key to stop the autoboot process. The user should be at the u-boot prompt =>.
