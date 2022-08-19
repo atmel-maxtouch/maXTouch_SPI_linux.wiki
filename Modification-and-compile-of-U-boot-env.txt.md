@@ -1,11 +1,12 @@
 Modification and compile of the U-boot-env.txt file
 ----------------------------
 
-The U-boot environment binary file  **_(u-boot-env.bin)_** contained in the project folder holds environment variables for u-boot. 
+The U-boot environment binary file  **_(u-boot-env.bin)_** contained in the project folder holds environment variables for u-boot.
+If the zImage or .fit file is modified in size, a new **_(u-boot-env.bin)_** will need to be created using the **_(create_env.sh)_** script.
 
 To adjust these particular parameters, the u-boot-env.txt file can be modified using a standard text editor.
 
-First, download the u-boot source code.  A tool called mkenvimage will be needed to create a new u-boot-env.bin file with the correct size for the new compiled zImage.  
+First, download the u-boot source code.  A tool called mkenvimage will be needed to create a new u-boot-env.bin file with the correct size for the new compiled zImage or .fit file.  The pda4 overlay is also added to the boot environment for convenience.
 
 The mkenvimage file is located in the **_u-boot-at91/tools/_** directory.
 
@@ -21,11 +22,11 @@ Save script content to a file (i.e. create-env.sh)
 
      MKENV=/home/<user-directory>/u-boot-at91/tools/mkenvimage
 
-     UBENV=/home/linux4sam-poky-sama5d3_xplained-headless-2021.04/u-boot-env.bin
+     UBENV=/home/linux4sam-poky-sama5d3_xplained-headless-2020.04/u-boot-env.bin
 
-     UBENVIN=/home/linux4sam-poky-sama5d3_xplained-headless-2021.04/u-boot-env.txt
+     UBENVIN=/home/linux4sam-poky-sama5d3_xplained-headless-2020.04/u-boot-env.txt
 
-     ITBNAME=/home/linux4sam-poky-sama5d3_xplained-headless-2021.04/sama5d3_xplained.itb
+     ITBNAME=/home/linux4sam-poky-sama5d3_xplained-headless-2020.04/sama5d3_xplained.itb
 
      kernelAddr=0x24000000
 
