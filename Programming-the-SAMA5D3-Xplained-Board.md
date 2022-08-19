@@ -27,6 +27,10 @@ Content of demo_linux_nandflash_usb.qml file:
 
     SerialConnection {
 
+    /* Uncomment below 2 lines when using with Windows based sam-ba application */
+    //port: "COM5"     /* Modify to COM port being used on user PC */
+    //baudRate: 57600
+
     device: SAMA5D3Xplained {
 		config {
 			nandflash {
