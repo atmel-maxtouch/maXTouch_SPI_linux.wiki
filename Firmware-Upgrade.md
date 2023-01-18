@@ -17,7 +17,7 @@ where
 
 The following is an example of the firmware update messages:
 
-    echo maxtouh ch.fw > /sys/bus/spi/drivers/mchp_spi_ts/spi0.3/update_fw
+    echo maxtouch.fw > /sys/bus/spi/drivers/mchp_spi_ts/spi0.3/update_fw
 
     mchp_spi_ts spi0.3: Opened firmware file: maxtouch.fw
     mchp_spi_ts spi0.3: File format is okay
